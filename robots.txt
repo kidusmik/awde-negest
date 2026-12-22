@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kidusmik.github.io/awde-negest/sitemap.xml
