@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Awde Negest (አውደ ነገሥት / ዓውደ ነገሥት) Has Moved to Mestawet | Official App</title>
+  <meta name="description" content="Awde Negest: Ethio Astrology (አውደ ነገሥት / ዓውደ ነገሥት / ዐውደ ነገሥት) has been permanently discontinued and replaced by Mestawet (መስታወት) — the official modern app on Google Play." />
+  <meta name="keywords" content="Awde Negest, Awdenegest, Awde Negest Ethio Astrology, አውደ ነገሥት, ዓውደ ነገሥት, ዐውደ ነገሥት, መስታወት, Mestawet, Ethiopian astrology app, Ge'ez name discovery, Fikare, Starx Development" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Sharing -->
+  <meta property="og:title" content="Awde Negest (አውደ ነገሥት) Has Moved to Mestawet (መስታወት)" />
+  <meta property="og:description" content="Download Mestawet on Google Play — the official successor to Awde Negest: Ethio Astrology (አውደ ነገሥት / ዓውደ ነገሥት)." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kidusmik.github.io/awde-negest/" />
+
+  <!-- Structured Data for Google Search -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "Mestawet (Awde Negest)",
+      "alternateName": [
+        "Awde Negest: Ethio Astrology",
+        "Awde Negest",
+        "አውደ ነገሥት",
+        "ዓውደ ነገሥት",
+        "ዐውደ ነገሥት",
+        "መስታወት",
+        "Mestawet"
+      ],
+      "operatingSystem": "ANDROID",
+      "applicationCategory": "LifestyleApplication",
+      "inLanguage": ["am", "en"],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Kidus Michael Worku"
+      },
+      "downloadUrl": "https://play.google.com/store/apps/details?id=com.kidusmik.mestawet&hl=am",
+      "installUrl": "https://play.google.com/store/apps/details?id=com.kidusmik.mestawet&hl=am"
+    }
+  </script>
+
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #171a21;
+      --border: #2a2f3a;
+      --text: #eef1f6;
+      --muted: #9aa3b2;
+      --accent: #e5b84b;
+      --accent-hover: #f0c966;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans Ethiopic", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #1d2230 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.7;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 700px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+      flex-wrap: wrap;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      background: rgba(229, 184, 75, 0.12);
+      border: 1px solid rgba(229, 184, 75, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    .lang-hint {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    h1 {
+      font-size: clamp(1.55rem, 4vw, 2.15rem);
+      line-height: 1.25;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      color: var(--accent);
+      font-size: 1.08rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      display: block;
+    }
+
+    .lang-section {
+      margin-bottom: 18px;
+    }
+
+    .lang-label {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      display: block;
+    }
+
+    p {
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-size: 0.98rem;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 10px 0 26px;
+      background: var(--accent);
+      color: #111318;
+      font-weight: 700;
+      font-size: 1rem;
+      text-decoration: none;
+      padding: 14px 26px;
+      border-radius: 12px;
+      transition: background 0.18s ease, transform 0.12s ease;
+    }
+
+    .cta:hover {
+      background: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .divider {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 22px 0;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 14px;
+    }
+
+    .box {
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+
+    .box h2 {
+      font-size: 0.95rem;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .box p {
+      font-size: 0.9rem;
+      margin-bottom: 0;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85em;
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: var(--text);
+    }
+
+    .variants {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 16px;
+      text-align: center;
+    }
+
+    footer {
+      margin-top: 22px;
+      font-size: 0.84rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="top-bar">
+      <span class="badge">ኦፊሴላዊ ማስታወቂያ · Official Notice</span>
+      <span class="lang-hint">አማርኛ / English</span>
+    </div>
+
+    <h1>አውደ ነገሥት (Awde Negest) ወደ «መስታወት» (Mestawet) ተሸጋግሯል</h1>
+    <span class="subtitle">Awde Negest: Ethio Astrology Has Moved to Mestawet</span>
+
+    <section class="lang-section" lang="am">
+      <span class="lang-label">አማርኛ</span>
+      <p>
+        የድሮው የአንድሮይድ መተግበሪያ <strong>አውደ ነገሥት (ዓውደ ነገሥት / ዐውደ ነገሥት)</strong>
+        (<code>com.starx.development.awdenegest</code>) <strong>በቋሚነት ቆሟል</strong>።
+      </p>
+      <p>
+        እባክዎ የድሮውን APK ከሌሎች ድረ-ገጾች አያውርዱ። ሁሉም አገልግሎቶች፣ ማሻሻያዎች እና አዳዲስ ዝመናዎች
+        አሁን የሚገኙት በኦፊሴላዊው አዲስ መተግበሪያ <strong>መስታወት (Mestawet)</strong> ውስጥ ብቻ ነው።
+      </p>
+    </section>
+
+    <a
+      class="cta"
+      href="https://play.google.com/store/apps/details?id=com.kidusmik.mestawet&hl=am"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      መስታወትን (Mestawet) ከGoogle Play ያውርዱ →
+    </a>
+
+    <hr class="divider" />
+
+    <section class="lang-section" lang="en">
+      <span class="lang-label">English</span>
+      <p>
+        The legacy Android app <strong>Awde Negest: Ethio Astrology</strong>
+        (<code>com.starx.development.awdenegest</code>, previously published under
+        <strong>Starx Development</strong>) has been <strong>permanently discontinued</strong>.
+      </p>
+      <p>
+        Please do not download outdated APK files from third-party mirror sites. All features,
+        fixes, and ongoing updates now live exclusively in the official successor app,
+        <strong>Mestawet</strong>, available free on Google Play.
+      </p>
+    </section>
+
+    <div class="grid">
+      <div class="box">
+        <h2>ለምን ወደ መስታወት? · Why Upgrade?</h2>
+        <p>
+          በአዲስ መልክ የተገነባ፣ ትክክለኛ የግዕዝ ቀን መቁጠሪያ፣ የስም ትርጉም፣ ፍካሬ እና ዘመናዊ ዲዛይን ያለው።
+          Rebuilt with accurate Ge'ez calendrical calculations, blind name discovery, and Fikare exploration.
+        </p>
+      </div>
+      <div class="box">
+        <h2>አማርኛ እና እንግሊዝኛ · Bilingual</h2>
+        <p>
+          ሙሉ በሙሉ በአማርኛ እና በእንግሊዝኛ በዋናው ገንቢ (Kidus Michael Worku) የሚዘምን እና የሚደገፍ።
+          Full Amharic and English experience maintained directly by the original developer.
+        </p>
+      </div>
+    </div>
+
+    <p class="variants">
+      Also searched as: አውደ ነገሥት · ዓውደ ነገሥት · ዐውደ ነገሥት · Awde Negest · Awdenegest · መስታወት
+    </p>
+
+    <footer>
+      Developed by <strong>Kidus Michael Worku</strong> ·
+      <a href="https://github.com/kidusmik" target="_blank" rel="noopener noreferrer">GitHub</a> ·
+      <a href="https://play.google.com/store/apps/details?id=com.kidusmik.mestawet&hl=am" target="_blank" rel="noopener noreferrer">Google Play</a>
+    </footer>
+  </main>
+</body>
+</html>
